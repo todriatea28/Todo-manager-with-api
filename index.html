@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bitcount+Single:wght@100..900&family=Indie+Flower&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Merienda:wght@300..900&family=Saira+Stencil+One&family=Tourney:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Todo manager</title>
+</head>
+<body>
+    <div class="container">
+ 
+    <h1>📚homework list✨</h1>
+ 
+    <!-- მონაცემების შეყვანის რიგი -->
+    <div class="input-row">
+      <input type="text" id="taskInput" placeholder="ახალი დავალება..." />
+      <button id="addbtn">დამატება</button>
+    </div>
+ 
+    <!-- სტატისტიკის 3 პატარა div -->
+    <div class="stat-box">
+      <div class="stat-box-item">
+        <span class="stat-num" id="statTotal">0</span>
+        <span class="stat-label">სულ</span>
+      </div>
+      <div class="stat-box-item">
+        <span class="stat-num" id="statDone">0</span>
+        <span class="stat-label">შესრულებული</span>
+      </div>
+      <div class="stat-box-item">
+        <span class="stat-num" id="statLeft">0</span>
+        <span class="stat-label">დარჩენილი</span>
+      </div>
+    </div>
+ 
+       <!-- დავალებების სია სადაც li უნდა ჩაამეატოს-->
+    <ul id="taskList">
+    </ul>
+ 
+    <!--  წაშლის ღილაკი -->
+    <div class="footer">
+      <button id="clearbtn">ყველას წაშლა</button>
+    </div>
+ 
+  </div>
+ 
+ <script type="module" src="main.js"></script>
+</body>
+</html>
